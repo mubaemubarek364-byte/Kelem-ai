@@ -1,0 +1,6 @@
+{
+  "name": "ቀለም",
+  "description": "ቀለም — Multilingual Personal AI Assistant supporting Amharic, Romanized Amharic, English, Arabic, Oromo, Tigrigna, visual analysis, and AI image & video prompt creation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

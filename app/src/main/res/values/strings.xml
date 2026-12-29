@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">ቀለም</string>
+    <string name="app_subtitle">Qelem • Personal AI Assistant</string>
+    <string name="nav_chat">ውይይት • Chat</string>
+    <string name="nav_studio">ስቱዲዮ • Studio</string>
+    <string name="nav_history">ታሪክ • History</string>
+    <string name="chat_input_hint">በፈለጉት ቋንቋ ይጠይቁ (አማርኛ, Selam, English, Oromo, Tigrigna, العربية)…</string>
+    <string name="chat_new_session">New Chat</string>
+    <string name="chat_attach_image">Attach Photo</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_copy">Copy</string>
+    <string name="chat_copied">Copied to clipboard</string>
+    <string name="chat_open_in_studio">Open in Studio</string>
+    <string name="studio_title">3D &amp; Veo 3.1 Studio</string>
+    <string name="studio_subtitle">Describe your idea in any language — Qelem generates 3D photos &amp; videos directly and crafts rich prompts.</string>
+    <string name="studio_idea_hint">ሀሳብዎን ይጻፉ (ለምሳሌ፦ “አዲስ አበባ በምሽት ዝናብ” or “Lalibela sunrise drone shot”)…</string>
+    <string name="studio_generate_prompt">Craft Detailed Prompt • Prompt አዘጋጅ</string>
+    <string name="studio_generate_image">Generate Photo • ፎቶ ፍጠር</string>
+    <string name="studio_generating_image">ፎቶ በመፈጠር ላይ ነው… Generating photo (30–60s)</string>
+    <string name="studio_save_prompt">Save Prompt</string>
+    <string name="studio_saved">Prompt saved to History</string>
+    <string name="studio_veo_note">በቀን እስከ 4 ባለ 10 ሰከንድ MP4 ቪዲዮዎችን በነጻ ያመነጫል። ንቁ HF ቪዲዮ አገልጋዮችን በራስ-ሰር ይፈልጋል፤ ነጻ Pollinations Key (enter.pollinations.ai) ካስገቡ ደግሞ Veo 3.1 Fast በቀጥታ ይሰራል።</string>
+    <string name="history_title">Saved Chats &amp; Prompts</string>
+    <string name="history_search_hint">Search conversations and prompts…</string>
+    <string name="history_empty_chats">No saved chats yet. Start a conversation with ቀለም!</string>
+    <string name="history_empty_prompts">No saved prompts yet. Craft one in Studio!</string>
+    <string name="persona_title">ስለ ቀለም • About Qelem</string>
+    <string name="persona_close">Close</string>
+    <string name="cd_qelem_emblem">Qelem AI emblem</string>
+    <string name="cd_remove_image">Remove attached image</string>
+    <string name="cd_generated_image">Generated photo by Qelem</string>
+    <string name="voice_live_title">Voice Live • በድምጽ አውራ</string>
+    <string name="amharic_keyboard_toggle">አማርኛ ኪቦርድ</string>
+</resources>
